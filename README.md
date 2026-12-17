@@ -11,7 +11,7 @@ cd EntregableF
 python -m http.server 5500
 ```
 
-Después visita `http://localhost:5500`.
+Visita `https://juanestudiante727-del.github.io/EntregableProgramaci-nG1/`.
 
 ## Datos editables
 
